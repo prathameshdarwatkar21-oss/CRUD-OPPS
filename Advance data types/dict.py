@@ -6,7 +6,7 @@
 
 # 3. Add a new key-value pair to a dictionary.
 
-# 4. Update the age of a student.
+# 4. Update the age of a student. new demo
 
 # 5. Print all keys and values using keys() and values().
 # 🟡 Moderate Level
