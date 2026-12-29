@@ -1,5 +1,5 @@
 # 3. Set (set)
-# 🟢 Easy Level
+# 🟢 Easy Level demo
 # 1. Create a set containing 5 numbers and print it.
 
 # 2. Add an element to a set using add().
